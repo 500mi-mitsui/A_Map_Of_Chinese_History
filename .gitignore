@@ -1,0 +1,17 @@
+.idea
+.vscode
+vendor
+metadata_json
+.DS_Store
+image
+# 临时文件
+.env
+__debug_bin*
+config_encrypted*
+node_modules
+package-lock.json
+package.json
+test/conf/mix-4096-ca-cert
+claude.md
+docs/seed_swagger.yaml
+docs
